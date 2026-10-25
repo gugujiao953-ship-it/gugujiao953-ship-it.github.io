@@ -76,7 +76,8 @@
           <p class="hero-tags" data-reveal>工艺美术 · 三维建模 · AI 辅助创作</p>
           <p class="hero-lead" data-reveal>
             我目前就读于长沙师范学院工艺美术专业，持续关注视觉设计、三维角色塑造与
-            AI 辅助创作。相比单纯的软件熟练度，我更在意从创意构思、风格控制到最终呈现的完整创作过程。
+            AI 辅助创作。相比单纯的软件熟练度，我更在意从创意构思、风格控制到最终呈现的完整创作过程——
+            最近一年，我把这种较真放进了一个真实产品：独立开发的开源五子棋应用「半步五子棋打谱」，已持续发版到 v1.2.0。
           </p>
           <div class="hero-actions" data-reveal>
             <a
@@ -145,7 +146,9 @@
               AI 工具参与下的内容生产。我希望把这些方向从零散技能逐步整理成完整方法，最终沉淀为更有辨识度的个人作品与项目。
             </p>
             <p>
-              目前我正在把校园阶段积累的设计、建模和活动组织经验转化为更清晰的案例表达方式，为后续的作品集建设和公开展示打基础。
+              目前我正在独立开发并持续维护开源项目「半步五子棋打谱」——一款移动优先的五子棋打谱、做题与 AI
+              分析工具，网页版（PWA）与 Android 双端，界面、引擎接入、使用手册到宣传物料都由自己完成，已发布 v1.2.0
+              正式版并保持每周量级的迭代节奏。与此同时，也在把校园阶段积累的设计、建模和活动组织经验转化为更清晰的案例表达，为作品集建设打基础。
             </p>
           </div>
           <div class="stats" data-reveal>
@@ -175,6 +178,18 @@
         <div class="news-grid">
           <ul class="news-list">
             <li data-reveal>
+              <span class="news-date">2026.10</span>
+              <p>「半步五子棋打谱」v1.2.0 正式版发布：横屏全页适配、过手记谱、KataGo 随包，并同步上线宣传落地页与全量使用手册。</p>
+            </li>
+            <li data-reveal>
+              <span class="news-date">2026.09</span>
+              <p>应用迭代至 v1.1.x：新增棋魂与 89 项成就系统、题库扩充到 6,367 题、图片识谱上屏核对，迭代节奏进入每周量级。</p>
+            </li>
+            <li data-reveal>
+              <span class="news-date">2026.08</span>
+              <p>「半步五子棋打谱」网页版（PWA）与 Android 安装包双端上线，项目在 GitHub 开源（MIT）。</p>
+            </li>
+            <li data-reveal>
               <span class="news-date">2024</span>
               <p>获得国家励志奖学金与学业三等奖学金。</p>
             </li>
@@ -188,11 +203,11 @@
             </li>
           </ul>
           <aside class="interests" data-reveal>
-            <h3>正在关注</h3>
+            <h3>正在做</h3>
             <ul>
-              <li>角色与形象塑造中的风格统一与表现力控制</li>
-              <li>AI 漫剧内容生成与镜头组织的工作流探索</li>
-              <li>将个人学习成果逐步整理为公开作品集与项目案例</li>
+              <li>「半步五子棋」的 iOS 支持：三步引导已上线，原生壳方案调研中</li>
+              <li>技能五子棋 Roguelike：36 关关卡重构策划</li>
+              <li>VCF / VCT 题目生成器：长题结构研究持续进行</li>
             </ul>
           </aside>
         </div>
@@ -291,8 +306,31 @@
           <span class="section-en">Works</span>
         </header>
         <div class="works-grid">
+          <!-- 半步五子棋打谱：首个真实作品卡（2026-10-25）。整卡可点，直达网页版。 -->
+          <article class="work-card wide work-live-card" data-reveal>
+            <div class="work-media">
+              <img src="assets/work-banbu.jpg" alt="半步五子棋打谱：打谱工作区实拍截图" loading="lazy" />
+            </div>
+            <div class="work-info">
+              <h3>半步五子棋打谱</h3>
+              <p>Banbu Gomoku</p>
+              <span class="work-live">v1.2.0 已发布</span>
+              <p class="work-desc">
+                移动优先的五子棋打谱、做题与 AI 分析工具：完整变化树、RenLib 大谱、6,367 题内置题库、
+                VCF 挑战与题目生成器，KataGo / Rapfi 引擎随包内置、全程离线。PWA 与 Android 双端，开源持续发版。
+              </p>
+            </div>
+            <a
+              class="work-stretch"
+              href="https://gugujiao953-ship-it.github.io/banbu-gomoku/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="打开半步五子棋网页版"
+            ></a>
+          </article>
+
           <!-- 替换点：将 .work-media 内的 SVG 换成 <img src="作品图" alt="..."> 即可 -->
-          <article class="work-card wide" data-reveal>
+          <article class="work-card" data-reveal>
             <div class="work-media">
               <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
                 <defs>
@@ -359,7 +397,7 @@
             </div>
           </article>
         </div>
-        <p class="works-note" data-reveal>作品正在整理，陆续上线。</p>
+        <p class="works-note" data-reveal>「半步五子棋打谱」已上线并持续发版；其余作品整理中，陆续上线。</p>
       </section>
 
       <!-- 联系 -->

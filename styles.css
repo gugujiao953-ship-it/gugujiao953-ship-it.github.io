@@ -1062,3 +1062,38 @@ img {
     transform: none;
   }
 }
+
+/* ── 作品卡 · 真实作品（2026-10-25）：半步五子棋打谱 ──────────────────
+   只作用于 .work-live-card，不影响原有占位卡；整卡可点（stretch link）。 */
+.work-card.work-live-card {
+  position: relative;
+}
+.work-live-card .work-info {
+  flex-wrap: wrap;
+}
+.work-live-card .work-desc {
+  flex-basis: 100%;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  line-height: 1.75;
+  margin-top: 2px;
+}
+.work-live {
+  margin-left: auto;
+  font-size: 0.78rem;
+  color: var(--paper-card);
+  background: var(--cinnabar);
+  border: 1px solid var(--cinnabar);
+  border-radius: 999px;
+  padding: 3px 11px;
+  white-space: nowrap;
+}
+.work-stretch {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+.work-live-card .work-desc {
+  font-family: var(--sans-body, var(--sans, inherit));
+  font-style: normal;
+}
