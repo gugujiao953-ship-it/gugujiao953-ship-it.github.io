@@ -1,0 +1,9 @@
+(;GM[4]FF[4]CA[UTF-8]SZ[15]GN[半步五子棋 · 白棋该堵哪一头？]RU[Freestyle];B[hh];W[jg];B[ii];W[gi];B[hj];W[ji];B[gk];W[fl];B[gh];W[jf];B[ih]C[白先，无禁。比较 A 点 F8 与 B 点 J8，哪边能赢？]LB[fh:A][jh:B]
+(;W[fh];B[jh]C[黑同时威胁 K8 和 K9，白只能挡一处。]
+(;W[kh];B[kg]C[黑斜线成五。])
+(;W[kg];B[kh]C[黑横线成五。]))
+(;W[jh]C[白堵住两条黑线，自己在 J 列形成活四。黑若冲四，白先挡。]
+(;B[fh];W[eh];B[jj];W[je]C[白在 J 列成五。])
+(;B[eh];W[fh];B[je];W[jj]C[白在 J 列成五。])
+(;B[jj];W[je]C[白在 J 列成五。])
+(;B[je];W[jj]C[白在 J 列成五。])))

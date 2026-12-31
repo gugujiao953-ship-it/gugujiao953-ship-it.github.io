@@ -1,0 +1,51 @@
+<svg class="material-swatch stones-lilies-stones" viewBox="0 40 204 120" aria-hidden="true" width="408" height="240" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="tg-pair-_r_24_-atelier-gem-lilies0-satin" x1=".2" y1="0" x2=".68" y2=".93">
+        <stop stop-color="#5fb9b5"></stop>
+        <stop offset=".5" stop-color="#175f62"></stop>
+        <stop offset="1" stop-color="#082430"></stop>
+      </linearGradient>
+      <radialGradient id="tg-pair-_r_24_-atelier-gem-lilies0-heart">
+        <stop offset=".64" stop-color="#0d383f"></stop>
+        <stop offset="1" stop-color="#0d383f" stop-opacity="0"></stop>
+      </radialGradient>
+      <g id="tg-pair-_r_24_-atelier-gem-lilies0-petal">
+        <path d="M0 -97C-28 -76 -47 -34 0 -5C40 -25 37 -65 0 -97Z" fill="url(#tg-pair-_r_24_-atelier-gem-lilies0-satin)" stroke="currentColor" stroke-width="4" stroke-linejoin="round"></path>
+        <path d="M-3 -87Q-34 -52 -12 -29Q-23 -57 -3 -87" fill="#fff" opacity=".6"></path>
+        <path d="M4 -86Q36 -41 0 -12Q18 -43 4 -86" fill="#0b464a" opacity=".46"></path>
+      </g>
+      <g id="tg-pair-_r_24_-atelier-gem-lilies0-whorl">
+        <g transform="rotate(0)"><use href="#tg-pair-_r_24_-atelier-gem-lilies0-petal"></use></g><g transform="rotate(90)"><use href="#tg-pair-_r_24_-atelier-gem-lilies0-petal"></use></g><g transform="rotate(180)"><use href="#tg-pair-_r_24_-atelier-gem-lilies0-petal"></use></g><g transform="rotate(270)"><use href="#tg-pair-_r_24_-atelier-gem-lilies0-petal"></use></g>
+        <g transform="rotate(45) scale(.98)"><g transform="rotate(0)"><use href="#tg-pair-_r_24_-atelier-gem-lilies0-petal"></use></g><g transform="rotate(90)"><use href="#tg-pair-_r_24_-atelier-gem-lilies0-petal"></use></g><g transform="rotate(180)"><use href="#tg-pair-_r_24_-atelier-gem-lilies0-petal"></use></g><g transform="rotate(270)"><use href="#tg-pair-_r_24_-atelier-gem-lilies0-petal"></use></g></g>
+      </g><g id="tg-pair-_r_24_-atelier-gem-lilies0" stroke-linecap="round" stroke-linejoin="round"><ellipse cy="7" rx="80" ry="81" fill="#102c36" opacity=".27"></ellipse>
+      <g color="#092e38"><use href="#tg-pair-_r_24_-atelier-gem-lilies0-whorl"></use><g transform="rotate(22.5) scale(.91)"><use href="#tg-pair-_r_24_-atelier-gem-lilies0-whorl"></use></g></g>
+      <circle r="69" fill="url(#tg-pair-_r_24_-atelier-gem-lilies0-heart)"></circle></g><g id="tg-pair-_r_24_-atelier-gem-lilies0-art" stroke-linecap="round" stroke-linejoin="round"><use href="#tg-pair-_r_24_-atelier-gem-lilies0"></use><g color="#135053" transform="rotate(4) scale(.69)"><use href="#tg-pair-_r_24_-atelier-gem-lilies0-whorl"></use></g>
+      <g fill="#f7b942">
+        <g transform="rotate(0)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(30)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(60)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(90)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(120)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(150)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(180)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(210)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(240)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(270)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(300)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(330)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g>
+      </g>
+      <circle r="17" fill="#df832e"></circle>
+      <g fill="#fff0a2"><g transform="rotate(0)"><ellipse cy="-12" rx="3.5" ry="7"></ellipse></g><g transform="rotate(60)"><ellipse cy="-12" rx="3.5" ry="7"></ellipse></g><g transform="rotate(120)"><ellipse cy="-12" rx="3.5" ry="7"></ellipse></g><g transform="rotate(180)"><ellipse cy="-12" rx="3.5" ry="7"></ellipse></g><g transform="rotate(240)"><ellipse cy="-12" rx="3.5" ry="7"></ellipse></g><g transform="rotate(300)"><ellipse cy="-12" rx="3.5" ry="7"></ellipse></g></g>
+      <circle r="6" fill="#ffdc64"></circle></g><linearGradient id="tg-pair-_r_24_-atelier-gem-lilies1-satin" x1=".2" y1="0" x2=".68" y2=".93">
+        <stop stop-color="#ffb5c8"></stop>
+        <stop offset=".5" stop-color="#fff9f1"></stop>
+        <stop offset="1" stop-color="#ffd2a9"></stop>
+      </linearGradient>
+      <radialGradient id="tg-pair-_r_24_-atelier-gem-lilies1-heart">
+        <stop offset=".64" stop-color="#fff4e8"></stop>
+        <stop offset="1" stop-color="#fff4e8" stop-opacity="0"></stop>
+      </radialGradient>
+      <g id="tg-pair-_r_24_-atelier-gem-lilies1-petal">
+        <path d="M0 -97C-28 -76 -47 -34 0 -5C40 -25 37 -65 0 -97Z" fill="url(#tg-pair-_r_24_-atelier-gem-lilies1-satin)" stroke="currentColor" stroke-width="4" stroke-linejoin="round"></path>
+        <path d="M-3 -87Q-34 -52 -12 -29Q-23 -57 -3 -87" fill="#fff" opacity=".6"></path>
+        <path d="M4 -86Q36 -41 0 -12Q18 -43 4 -86" fill="#e87898" opacity=".46"></path>
+      </g>
+      <g id="tg-pair-_r_24_-atelier-gem-lilies1-whorl">
+        <g transform="rotate(0)"><use href="#tg-pair-_r_24_-atelier-gem-lilies1-petal"></use></g><g transform="rotate(90)"><use href="#tg-pair-_r_24_-atelier-gem-lilies1-petal"></use></g><g transform="rotate(180)"><use href="#tg-pair-_r_24_-atelier-gem-lilies1-petal"></use></g><g transform="rotate(270)"><use href="#tg-pair-_r_24_-atelier-gem-lilies1-petal"></use></g>
+        <g transform="rotate(45) scale(.98)"><g transform="rotate(0)"><use href="#tg-pair-_r_24_-atelier-gem-lilies1-petal"></use></g><g transform="rotate(90)"><use href="#tg-pair-_r_24_-atelier-gem-lilies1-petal"></use></g><g transform="rotate(180)"><use href="#tg-pair-_r_24_-atelier-gem-lilies1-petal"></use></g><g transform="rotate(270)"><use href="#tg-pair-_r_24_-atelier-gem-lilies1-petal"></use></g></g>
+      </g><g id="tg-pair-_r_24_-atelier-gem-lilies1" stroke-linecap="round" stroke-linejoin="round"><ellipse cy="7" rx="80" ry="81" fill="#102c36" opacity=".27"></ellipse>
+      <g color="#8b526d"><use href="#tg-pair-_r_24_-atelier-gem-lilies1-whorl"></use><g transform="rotate(22.5) scale(.91)"><use href="#tg-pair-_r_24_-atelier-gem-lilies1-whorl"></use></g></g>
+      <circle r="69" fill="url(#tg-pair-_r_24_-atelier-gem-lilies1-heart)"></circle></g><g id="tg-pair-_r_24_-atelier-gem-lilies1-art" stroke-linecap="round" stroke-linejoin="round"><use href="#tg-pair-_r_24_-atelier-gem-lilies1"></use><g color="#d2818a" transform="rotate(4) scale(.69)"><use href="#tg-pair-_r_24_-atelier-gem-lilies1-whorl"></use></g>
+      <g fill="#f7b942">
+        <g transform="rotate(0)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(30)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(60)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(90)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(120)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(150)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(180)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(210)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(240)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(270)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(300)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g><g transform="rotate(330)"><path d="M0 -9Q-9 -30 0 -30Q8 -29 0 -9"></path></g>
+      </g>
+      <circle r="17" fill="#df832e"></circle>
+      <g fill="#fff0a2"><g transform="rotate(0)"><ellipse cy="-12" rx="3.5" ry="7"></ellipse></g><g transform="rotate(60)"><ellipse cy="-12" rx="3.5" ry="7"></ellipse></g><g transform="rotate(120)"><ellipse cy="-12" rx="3.5" ry="7"></ellipse></g><g transform="rotate(180)"><ellipse cy="-12" rx="3.5" ry="7"></ellipse></g><g transform="rotate(240)"><ellipse cy="-12" rx="3.5" ry="7"></ellipse></g><g transform="rotate(300)"><ellipse cy="-12" rx="3.5" ry="7"></ellipse></g></g>
+      <circle r="6" fill="#ffdc64"></circle></g></defs><g class="tg-pair-stones"><g><g><use href="#tg-pair-_r_24_-atelier-gem-lilies0" transform="translate(52 100) scale(0.44)"></use></g><text x="52" y="114.11795000000001" class="move-number black" style="font-size: 40.337px; font-family: Arial, sans-serif; fill: rgb(255, 255, 255); stroke: none; font-weight: 700; text-anchor: middle; stroke-width: 1px; paint-order: normal; font-variant-numeric: normal;">19</text></g><g><g><use href="#tg-pair-_r_24_-atelier-gem-lilies1" transform="translate(152 100) scale(0.44)"></use></g><text x="152" y="114.11795000000001" class="move-number white last-move-number" style="font-size: 40.337px; font-family: Arial, sans-serif; fill: rgb(108, 18, 57); stroke: none; font-weight: 700; text-anchor: middle; stroke-width: 0.8px; paint-order: stroke; font-variant-numeric: normal;">20</text></g></g></svg>
