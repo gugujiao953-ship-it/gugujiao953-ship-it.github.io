@@ -1,0 +1,44 @@
+.pig3d[data-pig3d] {
+  position:relative; isolation:isolate; width:100%; aspect-ratio:1.35; min-width:0;container:turntable / inline-size;
+  overflow:hidden; background:#f5efe2; color:#463b29;
+  user-select:none; -webkit-user-select:none; -webkit-touch-callout:none;
+}
+.pig3d[data-pig3d]>canvas,.pig3d[data-pig3d]>.pig-poster {
+  position:absolute; inset:0; display:block; object-fit:contain; width:100%; height:100%; max-width:none; margin:0;
+}
+.pig3d[data-pig3d]>canvas {opacity:0;pointer-events:none;outline-offset:-4px;}
+.pig3d[data-pig-ready="yes"]>canvas {opacity:1;pointer-events:auto;cursor:grab;touch-action:pan-y pinch-zoom}
+.pig3d[data-pig-ready="yes"]>canvas.pig-grab {cursor:grabbing}
+.pig3d[data-pig-ready="yes"]>.pig-poster {visibility:hidden}
+.pig3d[data-pig3d]>.pig-controls {
+  position:absolute; bottom:clamp(5px,1vw,17px); left:50%; z-index:1; display:none;
+  transform:translateX(-50%); align-items:center; flex-wrap:nowrap; gap:3px; padding:2px;
+  font:500 13px/1.3 "Microsoft YaHei UI","Microsoft YaHei","PingFang SC",sans-serif;
+  letter-spacing:.025em; white-space:nowrap; color:#514432;
+  border-radius:32px; border:1px solid #715e3a36; background:#fffdf5e8;
+}
+.pig3d[data-pig-ready="yes"]>.pig-controls{display:flex}
+.pig3d[data-pig3d] .pig-controls>button {
+  width:38px;height:38px;border:0;border-radius:100%;cursor:pointer;appearance:none;display:grid;place-items:center;
+  margin:0;background:transparent;padding:0;color:inherit;touch-action:manipulation;
+}
+.pig3d[data-pig3d] .pig-controls>button:last-child{background:#e7dcc5}
+.pig3d[data-pig3d] .pig-controls>button:hover {background:#d8c8a9}
+.pig3d[data-pig3d] .pig-controls>button:focus-visible,.pig3d[data-pig3d]>canvas:focus-visible{outline:2px solid #6b4b21}
+.pig3d[data-pig3d] .pig-caption{display:block;padding:0 4px;font:inherit;color:inherit}
+@media(max-width:600px){
+  .pig3d[data-pig3d]>.pig-controls{font-size:12px;bottom:5px;gap:0;padding:0}
+  .pig3d[data-pig3d] .pig-controls>button{width:36px;height:36px}
+}
+@container turntable (width < 480px) {
+  .pig3d[data-pig3d]>.pig-controls{font-size:12px;bottom:5px;gap:0;padding:0}
+  .pig3d[data-pig3d] .pig-controls>button{width:36px;height:36px}
+}
+@container turntable (width < 270px) {
+  .pig3d[data-pig3d] .pig-caption{display:none}
+  .pig3d[data-pig3d] .pig-controls>button{width:30px;height:30px}
+}
+@media print{
+  .pig3d[data-pig3d]>canvas,.pig3d[data-pig3d]>.pig-controls{display:none!important}
+  .pig3d[data-pig3d]>.pig-poster{visibility:visible!important}
+}
